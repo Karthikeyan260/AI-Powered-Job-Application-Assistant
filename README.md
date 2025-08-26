@@ -17,7 +17,7 @@ A comprehensive AI-powered tool that helps job seekers optimize their resumes, g
 - **✍️ Cover Letter Generation**: Personalized, compelling cover letters tailored to specific roles
 - **📈 Skill Gap Analysis**: Identification of missing skills with actionable learning recommendations
 - **📊 Progress Tracking**: Historical analysis and trend visualization
-- ** Interactive Web Interface**: User-friendly Streamlit interface
+- **🌐 Interactive Web Interface**: User-friendly Streamlit interface
 - **📂 Multi-format Support**: PDF, DOCX, and text file processing
 
 ## 🛠️ Technology Stack
@@ -102,7 +102,7 @@ GEMINI_API_KEY = "your_actual_gemini_api_key_here"
 
 ```
 ├── app.py                          # Main Streamlit application entry point
-├── ai_job_assistant_minimal.py     # Core application logic
+├── ai_job_assistant_minimal.py     # Core application logic  
 ├── requirements.txt                # Python dependencies
 ├── README.md                       # This file
 ├── .streamlit/
@@ -140,117 +140,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Google Gemini** for powerful AI capabilities
 - **Streamlit** for the amazing web framework
 - **Open Source Community** for incredible libraries and tools
-
-## 📞 Support
-
-- **Issues**: [GitHub Issues](https://github.com/Karthikeyan260/AI-Powered-Job-Application-Assistant/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Karthikeyan260/AI-Powered-Job-Application-Assistant/discussions)
-- **Documentation**: Available in the app's help sections
-
----
-
-**🎯 Transform your job search with AI-powered optimization!**
-
-Made with ❤️ by [Karthikeyan](https://github.com/Karthikeyan260)
-
-## 📖 Usage Guide
-
-### 1. Profile Setup
-- Navigate to **Profile Setup** in the sidebar
-- Fill in your personal information (name, email, experience)
-- Upload your resume (PDF, DOCX, or paste text)
-- Optionally upload your cover letter
-- List your skills (comma-separated)
-- Save your profile
-
-### 2. Job Analysis
-- Go to **Job Analysis & Optimization**
-- Select your user profile
-- Enter the job title and company name
-- Paste the complete job description
-- Click **Analyze Job Fit** to get AI-powered insights
-
-### 3. View Results
-- **Overview Metrics**: Resume score, job match score, skill gaps
-- **Visual Analysis**: Interactive charts and graphs
-- **Skill Gap Analysis**: Missing skills with learning recommendations
-- **Optimized Documents**: Generated cover letter and resume suggestions
-- **Learning Resources**: Specific courses and practice projects
-
-### 4. Track Progress
-- Visit **History** to see your analysis timeline
-- View trends in your scores over time
-- Compare different job applications
-
-## 🎯 Multi-Agent Architecture
-
-The system uses specialized AI agents orchestrated by LangGraph:
-
-1. **Resume Analyzer Agent**: Extracts key skills, achievements, and experience
-2. **Job Matching Agent**: Compares candidate profile against job requirements
-3. **Cover Letter Optimizer Agent**: Generates personalized, role-specific content
-4. **Skill Gap Analyzer**: Identifies missing skills and recommends learning paths
-
-## 📁 File Structure
-
-```
-ai_job_assistant.py     # Main application file (single file solution)
-requirements.txt        # Python dependencies
-README.md              # This file
-data/                  # Auto-created directory for user data
-├── users.json         # User profiles
-└── analysis_history.json  # Analysis history
-```
-
-## 🔧 Configuration Options
-
-### Environment Variables (Optional)
-Create a `.env` file for additional configuration:
-```
-GEMINI_API_KEY=your_api_key_here
-DATA_DIRECTORY=./data
-MAX_FILE_SIZE=10MB
-```
-
-### Customization
-- Modify skill keywords in `DocumentProcessor.extract_skills_from_text()`
-- Adjust AI prompts in agent classes for different analysis styles
-- Add new visualization types in `VisualizationManager`
-
-## 📊 Sample Workflow
-
-1. **User uploads resume and job description**
-2. **LangGraph orchestrates multi-agent workflow**:
-   - Resume analysis for key skills and achievements
-   - Job matching against requirements
-   - Cover letter optimization
-   - Skill gap identification
-3. **Gemini 2.0 Flash generates recommendations**
-4. **Results compiled into actionable format**:
-   - Optimized resume and cover letter
-   - Skill gap report with learning resources
-   - Job match score and recommendations
-
-## 🎨 Features Showcase
-
-### Interactive Visualizations
-- **Job Match Gauge**: Visual compatibility score
-- **Skills Radar Chart**: Current vs required skills comparison
-- **Skill Gap Bar Chart**: Missing skills analysis
-- **Progress Trends**: Historical performance tracking
-
-### AI-Powered Insights
-- **Resume Optimization**: Specific suggestions for improvement
-- **Keyword Matching**: Alignment with job requirements
-- **Cover Letter Generation**: Personalized and compelling content
-- **Learning Recommendations**: Targeted skill development paths
-
-## 🔒 Privacy & Security
-
-- All data stored locally on your machine
-- No sensitive information sent to external servers (except AI API calls)
-- User profiles and analysis history kept private
-- API keys handled securely during session only
 
 ## 🚀 Future Enhancements
 
@@ -298,26 +187,12 @@ For issues and questions:
 2. Review error messages in the application
 3. Ensure all requirements are properly installed
 4. Verify your API key is working
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 🙏 Acknowledgments
-
-- **Google Gemini** for powerful AI capabilities
-- **LangGraph** for workflow orchestration
-- **Streamlit** for rapid web app development
-- **Open Source Community** for amazing libraries and tools
-
-## ⭐ Contributing
-
-This is a single-file application designed for simplicity. To contribute:
-1. Fork the project
-2. Make your changes to `ai_job_assistant.py`
-3. Test thoroughly
-4. Submit a pull request with detailed description
+- **Issues**: [GitHub Issues](https://github.com/Karthikeyan260/AI-Powered-Job-Application-Assistant/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Karthikeyan260/AI-Powered-Job-Application-Assistant/discussions)
+- **Documentation**: Available in the app's help sections
 
 ---
 
-**Made with ❤️ by AI Assistant | August 26, 2025**
+**🎯 Transform your job search with AI-powered optimization!**
+
+Made with ❤️ by [Karthikeyan](https://github.com/Karthikeyan260)
