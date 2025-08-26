@@ -6,7 +6,7 @@ A comprehensive AI-powered tool that helps job seekers optimize their resumes, g
 
 ## 🚀 Live Demo
 
-**Try it now:** [https://your-app-name.streamlit.app](https://your-app-name.streamlit.app)
+**Try it now:** [https://ai-powered-job-application-assistant.streamlit.app/](https://ai-powered-job-application-assistant.streamlit.app/)
 
 > **Note:** You'll need a Google Gemini API key to use the application. Get one free from [Google AI Studio](https://makersuite.google.com/app/apikey).
 
@@ -32,7 +32,7 @@ A comprehensive AI-powered tool that helps job seekers optimize their resumes, g
 ## 🚀 Quick Start
 
 ### Option 1: Use the Live App (Recommended)
-1. Visit [https://your-app-name.streamlit.app](https://your-app-name.streamlit.app)
+1. Visit [https://ai-powered-job-application-assistant.streamlit.app/](https://ai-powered-job-application-assistant.streamlit.app/)
 2. Get your Gemini API key from [Google AI Studio](https://makersuite.google.com/app/apikey)
 3. Enter your API key in the sidebar
 4. Start optimizing your job applications!
