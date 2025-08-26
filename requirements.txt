@@ -1,25 +1,25 @@
 # AI-Powered Job Application Assistant Requirements
-# Optimized for Streamlit Cloud deployment
+# Essential packages for core functionality
 
 # Core AI library (REQUIRED)
-google-generativeai==0.8.3
+google-generativeai>=0.3.0
 
 # Web interface (REQUIRED)
 streamlit>=1.28.0
 
-# Data visualization
-plotly>=5.17.0
-
-# Data processing
+# Data processing (REQUIRED)
 pandas>=2.0.0
 numpy>=1.24.0
 
-# Document processing
-python-docx>=0.8.11
+# Document processing (for PDF/DOCX upload)
 PyPDF2>=3.0.0
+python-docx>=0.8.11
 
-# Text analysis
+# Text analysis (for advanced similarity)
 scikit-learn>=1.3.0
 
-# Utilities
+# Visualization (for charts)
+plotly>=5.17.0
+
+# Basic utilities
 requests>=2.31.0
